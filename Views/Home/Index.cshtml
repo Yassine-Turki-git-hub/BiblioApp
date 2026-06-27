@@ -1,0 +1,142 @@
+﻿@model DashboardViewModel
+
+<div class="container mt-4">
+
+    <h1 class="mb-4 text-primary">
+        Tableau de Bord
+    </h1>
+
+    <div class="row">
+
+        <!-- LIVRES -->
+        <div class="col-md-4 mb-4">
+
+            <div class="card shadow border-primary">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title text-primary">
+                        Livres
+                    </h5>
+
+                    <h1>
+                        @Model.NombreLivres
+                    </h1>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- AUTEURS -->
+        <div class="col-md-4 mb-4">
+
+            <div class="card shadow border-success">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title text-success">
+                        Auteurs
+                    </h5>
+
+                    <h1>
+                        @Model.NombreAuteurs
+                    </h1>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- EMPRUNTS -->
+        <div class="col-md-4 mb-4">
+
+            <div class="card shadow border-warning">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title text-warning">
+                        Emprunts en cours
+                    </h5>
+
+                    <h1>
+                        @Model.EmpruntsEnCours
+                    </h1>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- DERNIERS EMPRUNTS -->
+
+    <div class="card shadow mt-4">
+
+        <div class="card-header bg-dark text-white">
+
+            <h4 class="mb-0">
+                Derniers emprunts
+            </h4>
+
+        </div>
+
+        <div class="card-body">
+
+            @if (Model.DerniersEmprunts.Any())
+            {
+                <table class="table table-bordered table-hover">
+
+                    <thead class="table-light">
+
+                        <tr>
+                            <th>Emprunteur</th>
+                            <th>Livre</th>
+                            <th>Date Emprunt</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                    @foreach (var emprunt in Model.DerniersEmprunts)
+                    {
+                        <tr>
+
+                            <td>
+                                @emprunt.NomEmprunteur
+                            </td>
+
+                            <td>
+                                @emprunt.Livre?.Titre
+                            </td>
+
+                            <td>
+                                @emprunt.DateEmprunt.ToString("dd/MM/yyyy")
+                            </td>
+
+                        </tr>
+                    }
+
+                    </tbody>
+
+                </table>
+            }
+            else
+            {
+                <div class="alert alert-info">
+
+                    Aucun emprunt trouvé.
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</div>

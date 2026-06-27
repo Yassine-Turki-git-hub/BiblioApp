@@ -1,0 +1,47 @@
+@model BiblioApp.Models.Emprunt
+
+<div class="container mt-4">
+
+    <div class="card shadow border-danger">
+
+        <div class="card-header bg-danger text-white">
+            <h3 class="mb-0">Supprimer Emprunt</h3>
+        </div>
+
+        <div class="card-body">
+
+            <div class="alert alert-warning">
+                Voulez-vous supprimer l'emprunt de
+                <strong>@Model.NomEmprunteur</strong>
+                pour le livre <strong>@Model.Livre?.Titre</strong> ?
+            </div>
+
+            <ul class="list-group mb-3">
+                <li class="list-group-item">
+                    <strong>Emprunteur :</strong> @Model.NomEmprunteur
+                </li>
+                <li class="list-group-item">
+                    <strong>Email :</strong> @Model.EmailEmprunteur
+                </li>
+                <li class="list-group-item">
+                    <strong>Livre :</strong> @Model.Livre?.Titre
+                </li>
+                <li class="list-group-item">
+                    <strong>Date d'emprunt :</strong> @Model.DateEmprunt.ToString("dd/MM/yyyy")
+                </li>
+                <li class="list-group-item">
+                    <strong>Date limite :</strong> @Model.DateLimite.ToString("dd/MM/yyyy")
+                </li>
+            </ul>
+
+            <form asp-action="Delete" method="post">
+                <input type="hidden" asp-for="Id" />
+                <button type="submit" class="btn btn-danger">Oui, supprimer</button>
+                <a asp-action="Index" class="btn btn-secondary">Annuler</a>
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,66 @@
+@model BiblioApp.Models.Livre
+
+<div class="container mt-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-warning">
+            <h3 class="mb-0">Modifier Livre</h3>
+        </div>
+
+        <div class="card-body">
+
+            <form asp-action="Edit" method="post">
+
+                <input type="hidden" asp-for="Id" />
+
+                @if (ViewData.ModelState.ErrorCount > 0)
+                {
+                    <div asp-validation-summary="All"
+                        class="alert alert-danger">
+                    </div>
+                }
+
+                <div class="mb-3">
+                    <label asp-for="Titre" class="form-label"></label>
+                    <input asp-for="Titre" class="form-control" />
+                    <span asp-validation-for="Titre" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="ISBN" class="form-label"></label>
+                    <input asp-for="ISBN" class="form-control" />
+                    <span asp-validation-for="ISBN" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="AnneePublication" class="form-label"></label>
+                    <input asp-for="AnneePublication" class="form-control" type="number" />
+                    <span asp-validation-for="AnneePublication" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="AuteurId" class="form-label">Auteur</label>
+                    <select asp-for="AuteurId"
+                            asp-items="ViewBag.AuteurId"
+                            class="form-select">
+                        <option value="">-- Choisir un auteur --</option>
+                    </select>
+                    <span asp-validation-for="AuteurId" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-warning">
+                    Modifier
+                </button>
+
+                <a asp-action="Index" class="btn btn-secondary">
+                    Annuler
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

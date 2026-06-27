@@ -1,0 +1,58 @@
+@model BiblioApp.Models.Auteur
+
+<div class="container mt-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-warning">
+            <h3 class="mb-0">Modifier Auteur</h3>
+        </div>
+
+        <div class="card-body">
+
+            <form asp-action="Edit" method="post">
+
+                <input type="hidden" asp-for="Id" />
+
+                @if (ViewData.ModelState.ErrorCount > 0)
+                {
+                    <div asp-validation-summary="All"
+                        class="alert alert-danger">
+                    </div>
+                }
+
+                <div class="mb-3">
+                    <label asp-for="Nom" class="form-label"></label>
+                    <input asp-for="Nom" class="form-control" />
+                    <span asp-validation-for="Nom" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Prenom" class="form-label"></label>
+                    <input asp-for="Prenom" class="form-control" />
+                    <span asp-validation-for="Prenom" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="DateNaissance" class="form-label"></label>
+                    <input asp-for="DateNaissance"
+                        asp-format="{0:yyyy-MM-dd}"
+                        type="date"
+                        class="form-control" />
+                </div>
+
+                <button type="submit" class="btn btn-warning">
+                    Modifier
+                </button>
+
+                <a asp-action="Index" class="btn btn-secondary">
+                    Annuler
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

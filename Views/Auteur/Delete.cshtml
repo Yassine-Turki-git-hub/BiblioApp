@@ -1,0 +1,48 @@
+@model BiblioApp.Models.Auteur
+
+<div class="container mt-4">
+
+    <div class="card shadow border-danger">
+
+        <div class="card-header bg-danger text-white">
+            <h3 class="mb-0">Supprimer Auteur</h3>
+        </div>
+
+        <div class="card-body">
+
+            <div class="alert alert-warning">
+                Voulez-vous supprimer :
+                <strong>@Model.NomComplet</strong> ?
+            </div>
+
+            <ul class="list-group mb-3">
+                <li class="list-group-item">
+                    <strong>Nom :</strong> @Model.Nom
+                </li>
+                <li class="list-group-item">
+                    <strong>Prénom :</strong> @Model.Prenom
+                </li>
+                <li class="list-group-item">
+                    <strong>Date de naissance :</strong> @Model.DateNaissance.ToShortDateString()
+                </li>
+            </ul>
+
+            <form asp-action="Delete" method="post">
+
+                <input type="hidden" asp-for="Id" />
+
+                <button type="submit" class="btn btn-danger">
+                    Oui, supprimer
+                </button>
+
+                <a asp-action="Index" class="btn btn-secondary">
+                    Annuler
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

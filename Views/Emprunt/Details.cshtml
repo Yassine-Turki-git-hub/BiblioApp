@@ -1,0 +1,89 @@
+@model BiblioApp.Models.Emprunt
+
+<div class="container mt-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-info text-white">
+            <h3 class="mb-0">Détails de l'Emprunt</h3>
+        </div>
+
+        <div class="card-body">
+
+            @if (Model.EstEnRetard)
+            {
+                <div class="alert alert-danger">
+                    ⚠️ Ce livre est en retard ! Date limite dépassée le @Model.DateLimite.ToString("dd/MM/yyyy").
+                </div>
+            }
+            else if (Model.EcheanceProche)
+            {
+                <div class="alert alert-warning">
+                    📅 L'échéance de retour approche : @Model.DateLimite.ToString("dd/MM/yyyy").
+                </div>
+            }
+
+            <ul class="list-group list-group-flush mb-3">
+
+                <li class="list-group-item">
+                    <strong>Emprunteur :</strong> @Model.NomEmprunteur
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Email :</strong> @Model.EmailEmprunteur
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Livre :</strong> @Model.Livre?.Titre
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Auteur :</strong> @Model.Livre?.Auteur?.NomComplet
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Date d'emprunt :</strong> @Model.DateEmprunt.ToString("dd/MM/yyyy")
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Date limite de retour :</strong> @Model.DateLimite.ToString("dd/MM/yyyy")
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Date de retour :</strong>
+                    @(Model.DateRetour.HasValue
+                        ? Model.DateRetour.Value.ToString("dd/MM/yyyy")
+                        : "Non retourné")
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Statut :</strong>
+                    @if (Model.DateRetour.HasValue)
+                    {
+                        <span class="badge bg-secondary">Retourné</span>
+                    }
+                    else if (Model.EstEnRetard)
+                    {
+                        <span class="badge bg-danger">En retard</span>
+                    }
+                    else if (Model.EcheanceProche)
+                    {
+                        <span class="badge bg-warning text-dark">Échéance proche</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-success">En cours</span>
+                    }
+                </li>
+
+            </ul>
+
+        </div>
+
+        <div class="card-footer">
+            <a asp-action="Index" class="btn btn-secondary">Retour</a>
+        </div>
+
+    </div>
+
+</div>

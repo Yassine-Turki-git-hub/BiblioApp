@@ -1,0 +1,77 @@
+@model BiblioApp.Models.Emprunt
+
+<div class="container mt-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">Nouvel Emprunt</h3>
+        </div>
+
+        <div class="card-body">
+
+            <form asp-action="Create" method="post">
+
+                @if (ViewData.ModelState.ErrorCount > 0)
+                {
+                    <div asp-validation-summary="All"
+                        class="alert alert-danger">
+                    </div>
+                }
+
+                <div class="mb-3">
+                    <label asp-for="NomEmprunteur" class="form-label"></label>
+                    <input asp-for="NomEmprunteur" class="form-control"
+                           placeholder="Nom complet de l'emprunteur" />
+                    <span asp-validation-for="NomEmprunteur" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="EmailEmprunteur" class="form-label"></label>
+                    <input asp-for="EmailEmprunteur" class="form-control" type="email"
+                           placeholder="email@exemple.com" />
+                    <span asp-validation-for="EmailEmprunteur" class="text-danger"></span>
+                    <div class="form-text">
+                        Un email de confirmation sera envoyé à cette adresse.
+                        Des rappels automatiques seront envoyés avant et après la date limite.
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="LivreId" class="form-label">Livre disponible</label>
+                    <select asp-for="LivreId"
+                            asp-items="ViewBag.LivreId"
+                            class="form-select">
+                        <option value="">-- Choisir un livre --</option>
+                    </select>
+                    <span asp-validation-for="LivreId" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="DateLimite" class="form-label"></label>
+                    <input asp-for="DateLimite"
+                        asp-format="{0:yyyy-MM-dd}"
+                        type="date"
+                        class="form-control"
+                        min="@DateTime.Today.AddDays(1).ToString("yyyy-MM-dd")" />
+                    <span asp-validation-for="DateLimite" class="text-danger"></span>
+                    <div class="form-text">
+                        Un rappel sera automatiquement envoyé 3 jours avant cette date.
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-success">
+                    Emprunter
+                </button>
+
+                <a asp-action="Index" class="btn btn-secondary">
+                    Annuler
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

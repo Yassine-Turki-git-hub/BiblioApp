@@ -1,0 +1,111 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFramework = net10.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.RootNamespace = BiblioApp
+build_property.RootNamespace = BiblioApp
+build_property.ProjectDir = /home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Auteur/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXV0ZXVyL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Auteur/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXV0ZXVyL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Auteur/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXV0ZXVyL0RldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Auteur/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXV0ZXVyL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Auteur/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQXV0ZXVyL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Emprunt/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRW1wcnVudC9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Emprunt/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRW1wcnVudC9EZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Emprunt/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRW1wcnVudC9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Emprunt/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRW1wcnVudC9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Livre/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTGl2cmUvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Livre/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTGl2cmUvRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Livre/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTGl2cmUvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Livre/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTGl2cmUvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Livre/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTGl2cmUvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/yassine-turki/Desktop/ملف/دراسة/cycle ingénieur/D-IINFO/D-IINFO 2025-2026/semèstre2/développement.Net/tp/BiblioApp/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-b8rok829jy
