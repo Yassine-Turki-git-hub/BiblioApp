@@ -40,11 +40,12 @@ L'application sépare distinctement les flux administratifs et le suivi automati
 Le projet respecte les principes de clean architecture et utilise **Entity Framework Core (Fluent API)** pour la gestion relationnelle (1:N).
 
 ### 📈 Diagramme de Cas d'Utilisation
-*(Remplacez le lien ci-dessous par votre propre image si nécessaire)*
-<img width="640" height="440" alt="diagramme de cas d&#39;utilisation" src="https://github.com/user-attachments/assets/ddb3f153-e644-4313-a44b-83841b85cba8" />
+<img width="640" height="440" alt="diagramme de cas d&#39;utilisation bg blanc" src="https://github.com/user-attachments/assets/8baa5c0f-ff9d-485c-8a36-7296574618e7" />
+
 
 ### 🗺️ Diagramme de Classes (Modèle de Données)
-<img width="580" height="430" alt="diagramme de classes" src="https://github.com/user-attachments/assets/7bff00f1-7106-4c39-a2d6-9bfbcb0706ad" />
+<img width="580" height="430" alt="diagramme de classes bg blanc" src="https://github.com/user-attachments/assets/88d5dcec-0424-4565-acc7-1b54c1d30122" />
+
 
 
 ---
@@ -76,6 +77,10 @@ Clonez le projet et configurez la chaîne de connexion dans le fichier `appsetti
 }
 ```
 ## 🎥 Demo
+
+
+https://github.com/user-attachments/assets/fda605b6-4abd-466d-bbb1-5ebe484b809d
+
 
 
 
